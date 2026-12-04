@@ -1,51 +1,51 @@
 {
-  "week": 47,
+  "week": 48,
   "year": 2026,
-  "generated_utc": "2026-11-27T23:53:57Z",
-  "pdf_url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm01472026.pdf",
+  "generated_utc": "2026-12-04T22:57:34Z",
+  "pdf_url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm01482026.pdf",
   "model": "text-parser",
   "skipped": [
     {
-      "week": 48,
+      "week": 49,
       "year": 2026,
       "reason": "not_posted"
     }
   ],
   "notices": [
     {
-      "chart": null,
-      "summary": "2026-06-15 To: 2027-11-13 Location: 41-48-47..230W Bridge Name: Bissell Lat:\n- Connecticut Bridge CONNECTICUT- CONNECTICUT RIVER \u2013 Bridge Rehabilitation \u2013 Beginning June 18, 2026 through November 12, 2027, :\nacross Connecticut River at mp 55.8, in Hartford, Connecticut. To perform this, work the contractor will be utilizing 2 barges in the -waterway, 8\u2019x40\u2019. The barges will be moved to the west\u2026",
-      "status": "ACTIVE",
-      "since": "2026-06-15",
-      "location": "North Channel Saybrook To New Haven Bridges"
-    },
-    {
       "chart": "13223",
-      "summary": "2026-03-05 To:.. MARINERS ARE REQUESTED TO COOPERATE WITH PARTICIPATING VESSELS FOR THE\nSAFETY OF ALL. ANY CONCERNED TRAFFIC CAN CONTACT NAVY SUPPORT CRAFT ON VHF CHANNELS 13,16. FOR MORE INFORMATION\nPLEASE CONTACT 401-832-6140.: 2026-11-20 To:. THIS RIGHT WHALE SLOW ZONE IS\nEndangered Species Advisory (TESS Advisory) IN EFFECT THROUGH DECEMBER 3, 2026.. THE SOUTH OF BAR HARBOR SLOW ZONE AREA IS\u2026",
+      "summary": "2026-03-05 To:.. MARINERS ARE REQUESTED TO COOPERATE WITH PARTICIPATING VESSELS FOR THE\nSAFETY OF ALL. ANY CONCERNED TRAFFIC CAN CONTACT NAVY SUPPORT CRAFT ON VHF CHANNELS 13,16. FOR MORE INFORMATION\nPLEASE CONTACT 401-832-6140.: 2026-11-20 To:. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT\nEndangered Species Advisory (TESS Advisory) THROUGH DECEMBER 3, 2026.. THE SOUTH OF BAR HARBOR SLOW ZONE AREA IS\u2026",
       "status": "TEMPORARY",
       "since": "2026-03-05",
-      "location": "Eastern Approach - East Naval Activity"
+      "location": "East Passage"
     },
     {
       "chart": null,
-      "summary": "2026-09-29 To: 2026-12-31 Location: 40.727531, -73.92891 Bridge Name: Lat:\nKosciusko Bridge From October 5, 2026 through December 30, 2026 between 9am to 3pm, contractors will be inspecting the Kosciuszko Bridge across Newtown Creek at mile 2.1, in Queens, NY. The contractor will be utilizing a 60\u2019 Under Bridge Lon:\nInspection Unit (UBIU) with manlift. Mariners requiring full vertical clearance\u2026",
+      "summary": "2026-06-15 To: 2027-01-01 Location: 40-48-01..420W Bridge Name: Lat::00 a.m. and 4:00 p.m., a barge with manlift will be operated under 125th St. (RFK) Bridge over Harlem River at mile 1.3 to perform inspections. Mariners requiring full horizontalLon:\nclearance can contact the contractor via marine radio VHF-FM Ch.. The barge with manlift will be -moved out of the navigable channel after work\u2026",
       "status": "ACTIVE",
-      "since": "2026-09-29",
-      "location": "East River"
+      "since": "2026-06-15",
+      "location": "Main Channel - East River Main Bridges"
     },
     {
       "chart": null,
-      "summary": "2026-07-20 Lat::. The project, managed by Grace Industries LLC, will take place at coordinates -from July 20, 2026, through December 31, 2026. Operations are scheduled Monday through Saturday, 6:00 AM to 6:00 PM, with cranes and material barges present at the site. Mariners in the area are advised to use slow speed (\u201cslowbell\u201d) near the\ncrane operations and may contact the operation via marine\u2026",
+      "summary": "2026-09-08 Lat:: 2027-06-30 Location: 40-48-05..992W Mariners are advised that Trevcon Construction Company LLC will :. Operations are scheduled daily from 0500 to 1800 in the vicinity of-48\u203206\u2033N, 53\u203223\u2033W. Applicable chart number is US5NYCFH. Equipment on scene will include a crane barge, material barge, and diving equipment. Mariners transiting the area are requested to exercise caution, proceed\u2026",
       "status": "ACTIVE",
-      "since": "2026-07-20",
+      "since": "2026-09-08",
       "location": "Main Channel - East River"
     },
     {
+      "chart": null,
+      "summary": "2026-07-01 To: 2027-12-31 Location: 41-12-19.:\nHousatonic 34.776W Bridge Name: Devon Railroad Bridge CONNECTICUT \u2013 HOUSATONIC RIVER \u2013 Bridge Repairs \u2013 Beginning July 20, 2026, :\nOr Fender Replacement 3.9. Contractor will be utilizing a barge in the navigational channel that will reduce the horizontal clearance to 41\u2019-6\u201d as well as -installing a platform under the bridge outside of the\u2026",
+      "status": "TEMPORARY",
+      "since": "2026-07-01",
+      "location": "Housatonic River"
+    },
+    {
       "chart": "12354",
-      "summary": "2024-09-13 To:.\nReported Mariners are advised to proceed with caution while transiting the area.: 2025-04-16 To: 2026-12-01 Location: Bridge Name: Lat:\nIsland Sound Eastern Stratford Ave Bridge CONNECTICUT \u2013 PEQUONNOCK RIVER \u2013 Bridge Rehab \u2013 From April 21, 2025 through November 30, :\nat mile 0.1. This truck is required for rehabilitation of the bridge. The work platform will not be in the\u2026",
+      "summary": "2024-09-13 To:.\nReported Mariners are advised to proceed with caution while transiting the area.: 2024-08-30 To: 2039-12-31\nMain Channel\nNobska Point Lighted Bell Buoy 26 15555 MISSING FD\nNobska Point Light 15560 LT EXT FD\nWatch Hill Lighted Bell Buoy 2 20025 LT EXT FD\nNapatree Point Ledge Lighted Bell Buoy 6 20045 LT EXT FD\nNapatree Point Ledge Lighted Bell Buoy 6 20045 LT EXT FD\nSeaflower Reef\u2026",
       "status": "ACTIVE",
       "since": "2024-09-13",
-      "location": "Corey Creek Entrance Buoy 6 28530"
+      "location": "Additional MSI Categories"
     },
     {
       "chart": null,
@@ -63,37 +63,23 @@
     },
     {
       "chart": null,
-      "summary": "2026-11-01To:#2 and Graving Dock #3... Mariners are advised to transit the area at the slowest safe speed, minimize wake, and proceed\nwith caution. Project vessels will monitor VHF-FM Channels 16 and 13, with a designated working channel to be established. Passing\narrangements should be coordinated via VHF radio, or in advance by telephone when necessary, and approximately 30 minutes may\u2026",
+      "summary": "2026-08-24 To: 2027-01-01 Location: 40-37-19..479W Bridge Name: Belt Pkwy Lat::00 am to 3:00 pm, a barge with manlift and tug boat #NY8360GY will be utilized to inspect the Belt Parkway Bridge across Paerdegat Basin at mile 0.2, in Brooklyn, NY. Mariners requiring full Lon:. Mariners are -advised to exercise caution and reduce wake when transiting the area. : 2026-10-13 To: 2026-12-31 Location:\u2026",
       "status": "ACTIVE",
-      "since": "2026-11-01",
-      "location": "New London Harbor"
-    },
-    {
-      "chart": null,
-      "summary": "2026-10-01 To: 2026-12-31 Location: 41-15-52..276W Lat:\nPart - North Channel SaybrookConstruction Mariners are advised that, in compliance with Department of the Army Permit No. NAE-2021-03025, Tilcon Connecticut, Inc. plans to To New (Excluding conduct maintenance dredging at 1 Forest Road, Branford, Connecticut, within Long Island Sound. The work is expected to commence and Lon:. Operations\u2026",
-      "status": "ACTIVE",
-      "since": "2026-10-01",
-      "location": "Long Island Sound Eastern"
+      "since": "2026-08-24",
+      "location": "Additional MSI Categories"
     },
     {
       "chart": "13275",
-      "summary": "Sandy Hook Bay\nAnchorage Buoy E 35525 MISSING FD\nPrivate Discrepancies\nAtlantic Highlands Light 4 35596.: 2026-09-02 To: 2027-03-01 Location: 41-39-23..712W Aid Name: Lat:\nSubmerged Lands Act (SLA) - Saquatucket of Change Saquatucket Harbor Buoy 1 LLNR: 14030 Action: CHANGE Action Type Change Light System Primary The U.S. Coast Guard will : CHANGE Saquatucket Harbor Buoy 1 (LLNR 14030) from an\u2026",
+      "summary": "2026-11-25 To:26\u203253.33\u2033N, 01\u203237.73\u2033W; 26\u203252.17\u2033N, 59\u203245.78\u2033W; 25\u203222.43\u2033N, 59\u203244.29\u2033W; and 25\u203223.15\u2033N,\n01\u203237.53\u2033W; and near Barnegat Inlet, bounded by 46\u203213.69\u2033N, 07\u203213.89\u2033W; 46\u203214.37\u2033N, 07\u203202.61\u2033W; 45\u203240.73\u2033N,\n06\u203254.89\u2033W; and 45\u203238.36\u2033N, 07\u203206.08\u2033W. Beginning approximately January 1, 2027, hopper dredges R.B. WEEKS and MAGDALEN will\nconduct dredging operations approximately three nautical miles\u2026",
       "status": "ACTIVE",
-      "since": "2026-09-02",
-      "location": "Sandy Hook Bay"
+      "since": "2026-11-25",
+      "location": "Dodge Rock Daybeacon 2 9840"
     },
     {
       "chart": null,
-      "summary": "Sector New York, Submerged Lands Act (SLA)\nPrivate Discrepancies\nEmpire Offshore Wind WTG C12 604.: 2026-11-18 To::00am, November 18, 2026, to 8:00am, November 25, 2026, Mariners are to avoid transiting within 500 meters of the\nZone following positions: C09: 20\u203225.307N, 26\u203250.160W; E08: 18\u203257.671N, 27\u203243.888W; D10: 19\u203234.629N, 25\u203259.594W;\nB05: 21\u203245.973N, 30\u203215.333W; C10: 20\u203215.2898N, 25\u203258.653W;\u2026",
+      "summary": "2026-11-30 To:.783N 073-32-00.362W and 40-19-38.780N 073-20-01.053W..\nThe vessel will deploy video systems at eight stations, with each deployment lasting approximately one hour. During hauling\noperations, the vessel will be operating at 4 knots or less with restricted maneuverability. Mariners are requested to use caution,\nmaintain a safe distance, and contact the vessel on VHF Channels 16 or\u2026",
       "status": "ACTIVE",
-      "since": "2026-11-18",
-      "location": "Sector New York, Submerged Lands Act (SLA)"
-    },
-    {
-      "chart": null,
-      "summary": "2026-11-19 To: 2027-03-31 Location: 40-31-59.:.120W Mariners are advised that the Wildlife Conservation Society will deploy three fully submerged acoustic recording Construction (Excluding (Excluding moorings near the northern end of Hudson Canyon, in proximity to the Seasonal Management Area for North Atlantic Right Whales, Lon:. Planned retrieval and redeployment is scheduled for March 2027.\u2026",
-      "status": "ACTIVE",
-      "since": "2026-11-19",
+      "since": "2026-11-30",
       "location": "Sector New York"
     }
   ],
