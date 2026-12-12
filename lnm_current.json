@@ -1,36 +1,36 @@
 {
-  "week": 48,
+  "week": 49,
   "year": 2026,
-  "generated_utc": "2026-12-04T22:57:34Z",
-  "pdf_url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm01482026.pdf",
+  "generated_utc": "2026-12-12T08:00:20Z",
+  "pdf_url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm01492026.pdf",
   "model": "text-parser",
   "skipped": [
     {
-      "week": 49,
+      "week": 50,
       "year": 2026,
       "reason": "not_posted"
     }
   ],
   "notices": [
     {
-      "chart": "13223",
-      "summary": "2026-03-05 To:.. MARINERS ARE REQUESTED TO COOPERATE WITH PARTICIPATING VESSELS FOR THE\nSAFETY OF ALL. ANY CONCERNED TRAFFIC CAN CONTACT NAVY SUPPORT CRAFT ON VHF CHANNELS 13,16. FOR MORE INFORMATION\nPLEASE CONTACT 401-832-6140.: 2026-11-20 To:. THIS RIGHT WHALE SLOW ZONE IS IN EFFECT\nEndangered Species Advisory (TESS Advisory) THROUGH DECEMBER 3, 2026.. THE SOUTH OF BAR HARBOR SLOW ZONE AREA IS\u2026",
+      "chart": null,
+      "summary": "2026-11-27 To: 2026-12-11\nPenobscot Endangered Location: 44-06-59..976W 44-06-59..012W 43-13-59..012W 43-13-59..976W 44-06-59... THE RIGHT WHALE SLOW ZONES ARE IN EFFECT THROUGH DECEMBER 010, 2026. NOAA REQUESTS MARINERS TO ROUTE\nMigration AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. THE SOUTH OF BAR HARBOR SLOW ZONE AREAS ARE\nBOUNDED BY: 44 DEGREES 07 MINUTES NORTH, 43 DEGREES 14\u2026",
       "status": "TEMPORARY",
-      "since": "2026-03-05",
-      "location": "East Passage"
+      "since": "2026-11-27",
+      "location": "Isle Au Haut Bay - East Threatened And"
     },
     {
       "chart": null,
-      "summary": "2026-06-15 To: 2027-01-01 Location: 40-48-01..420W Bridge Name: Lat::00 a.m. and 4:00 p.m., a barge with manlift will be operated under 125th St. (RFK) Bridge over Harlem River at mile 1.3 to perform inspections. Mariners requiring full horizontalLon:\nclearance can contact the contractor via marine radio VHF-FM Ch.. The barge with manlift will be -moved out of the navigable channel after work\u2026",
+      "summary": "2026-11-12 To: 2026-12-31 Location: 40.716511, -73.922681 Bridge Name: Lat:\nGrand St Bridge From November 16, 2026 through December 30, 2026 between 9:00 a.m. and 3:00 p.m. NYSDOT will be utilizing a motorboat with scaffolding to inspect the Grand Street Ave Bridge over Newtown Creek at mile 3.1 for bridge Lon:\ninspectionsRajesh Subedi (929) 471-3140. Mariners are advised to exercise caution and\u2026",
       "status": "ACTIVE",
-      "since": "2026-06-15",
-      "location": "Main Channel - East River Main Bridges"
+      "since": "2026-11-12",
+      "location": "East River"
     },
     {
       "chart": null,
-      "summary": "2026-09-08 Lat:: 2027-06-30 Location: 40-48-05..992W Mariners are advised that Trevcon Construction Company LLC will :. Operations are scheduled daily from 0500 to 1800 in the vicinity of-48\u203206\u2033N, 53\u203223\u2033W. Applicable chart number is US5NYCFH. Equipment on scene will include a crane barge, material barge, and diving equipment. Mariners transiting the area are requested to exercise caution, proceed\u2026",
+      "summary": "2026-12-08 Lat:: 2026-12-11 Location: 40-44-53..692W Mariners are advised of bridge diving inspection operations at \u00b0Lon:\u00b0. Operations are scheduled from 8:00 a.m. to 4:00 p.m., December 8 through December 10, 2026. A 21-foot -work vessel and dive equipment will be on scene. The navigable waterway is not expected to be impeded; however, mariners are requested to exercise caution when transiting\u2026",
       "status": "ACTIVE",
-      "since": "2026-09-08",
+      "since": "2026-12-08",
       "location": "Main Channel - East River"
     },
     {
@@ -38,18 +38,25 @@
       "summary": "2026-07-01 To: 2027-12-31 Location: 41-12-19.:\nHousatonic 34.776W Bridge Name: Devon Railroad Bridge CONNECTICUT \u2013 HOUSATONIC RIVER \u2013 Bridge Repairs \u2013 Beginning July 20, 2026, :\nOr Fender Replacement 3.9. Contractor will be utilizing a barge in the navigational channel that will reduce the horizontal clearance to 41\u2019-6\u201d as well as -installing a platform under the bridge outside of the\u2026",
       "status": "TEMPORARY",
       "since": "2026-07-01",
-      "location": "Housatonic River"
+      "location": "Long Island Sound Eastern Part - Bridges"
     },
     {
       "chart": "12354",
-      "summary": "2024-09-13 To:.\nReported Mariners are advised to proceed with caution while transiting the area.: 2024-08-30 To: 2039-12-31\nMain Channel\nNobska Point Lighted Bell Buoy 26 15555 MISSING FD\nNobska Point Light 15560 LT EXT FD\nWatch Hill Lighted Bell Buoy 2 20025 LT EXT FD\nNapatree Point Ledge Lighted Bell Buoy 6 20045 LT EXT FD\nNapatree Point Ledge Lighted Bell Buoy 6 20045 LT EXT FD\nSeaflower Reef\u2026",
+      "summary": "2026-06-26 To: 2026-07-04 Location: LARCHMONT, NY \u2013 LARCHMONT HARBOR \u2013 LONG\nLarchmont Harbor East ISLAND SOUND - FIREWORKS SAFETY ZONE Details::00 p.m. until 10:30 p.m. The fireworks barge\nwill be in approximate position 55\u201944\u2019(WGS84) and the Safety Zone encompasses all waters within a 400-\nfoot radius from the barge. Vessels may not enter, remain in, or transit through the Safety Zone during the\u2026",
       "status": "ACTIVE",
-      "since": "2024-09-13",
-      "location": "Additional MSI Categories"
+      "since": "2026-06-26",
+      "location": "Larchmont Harbor East Entrance"
     },
     {
       "chart": null,
-      "summary": "2026-11-19 To: 2026-12-22 Mariners are advised that the U.S. Army Corps of\nEastern Part - Mattituck Construction Engineers is conducting maintenance dredging operations within the Federal Navigation Channel at Mattituck Inlet, New York.. The dredging operation utilizes floating pipeline and associated equipment extending across portions of the channel.. Frequent\ninterruptions have significantly\u2026",
+      "summary": "2024-08-30 To: 2039-12-31\nMain Channel\nNobska Point Lighted Bell Buoy 26 15555 MISSING FD\nNobska Point Light 15560 LT EXT FD\nWatch Hill Lighted Bell Buoy 2 20025 LT EXT FD\nNapatree Point Ledge Lighted Bell Buoy 6 20045 LT EXT FD\nNapatree Point Ledge Lighted Bell Buoy 6 20045 LT EXT FD\nSeaflower Reef Light 20155 LT EXT FD\nGowanus Flats Lighted Buoy 32 34990 OFF STATION FD\nPrivate\u2026",
+      "status": "ACTIVE",
+      "since": "2024-08-30",
+      "location": "Logan Airport Security Zone"
+    },
+    {
+      "chart": null,
+      "summary": "2026-11-19 To: 2026-12-22 Mariners are advised that the U.S. Army Corps of\nEastern Part - Mattituck Construction Engineers is conducting maintenance dredging within the Federal Navigation Channel at Mattituck Inlet, Riverhead, New York.. The dredging operation utilizes a floating pipeline and associated equipment extending across portions of the channel..\nFrequent interruptions have significantly\u2026",
       "status": "ACTIVE",
       "since": "2026-11-19",
       "location": "Long Island Sound"
@@ -63,24 +70,38 @@
     },
     {
       "chart": null,
-      "summary": "2026-08-24 To: 2027-01-01 Location: 40-37-19..479W Bridge Name: Belt Pkwy Lat::00 am to 3:00 pm, a barge with manlift and tug boat #NY8360GY will be utilized to inspect the Belt Parkway Bridge across Paerdegat Basin at mile 0.2, in Brooklyn, NY. Mariners requiring full Lon:. Mariners are -advised to exercise caution and reduce wake when transiting the area. : 2026-10-13 To: 2026-12-31 Location:\u2026",
+      "summary": "New Bedford Harbor Channel\nNew Bedford Channel - New Hazards To An uncharted wreck has been identified during recent survey work with the following details: length: @13m, Width:@10m Height offLat:\nBedford Harbor Navigation seafloor:@4.9m Least Depth:@4.9m in position 41-38-37.41N, 070-55-08.07W :\u00b0 : 2026-10-21 To: 2027-07-09 DW White Construction Inc. will Lat:\nBedford Harbor Construction conduct\u2026",
       "status": "ACTIVE",
-      "since": "2026-08-24",
-      "location": "Additional MSI Categories"
-    },
-    {
-      "chart": "13275",
-      "summary": "2026-11-25 To:26\u203253.33\u2033N, 01\u203237.73\u2033W; 26\u203252.17\u2033N, 59\u203245.78\u2033W; 25\u203222.43\u2033N, 59\u203244.29\u2033W; and 25\u203223.15\u2033N,\n01\u203237.53\u2033W; and near Barnegat Inlet, bounded by 46\u203213.69\u2033N, 07\u203213.89\u2033W; 46\u203214.37\u2033N, 07\u203202.61\u2033W; 45\u203240.73\u2033N,\n06\u203254.89\u2033W; and 45\u203238.36\u2033N, 07\u203206.08\u2033W. Beginning approximately January 1, 2027, hopper dredges R.B. WEEKS and MAGDALEN will\nconduct dredging operations approximately three nautical miles\u2026",
-      "status": "ACTIVE",
-      "since": "2026-11-25",
-      "location": "Dodge Rock Daybeacon 2 9840"
+      "since": "2026-10-21",
+      "location": "New Bedford Harbor Channel"
     },
     {
       "chart": null,
-      "summary": "2026-11-30 To:.783N 073-32-00.362W and 40-19-38.780N 073-20-01.053W..\nThe vessel will deploy video systems at eight stations, with each deployment lasting approximately one hour. During hauling\noperations, the vessel will be operating at 4 knots or less with restricted maneuverability. Mariners are requested to use caution,\nmaintain a safe distance, and contact the vessel on VHF Channels 16 or\u2026",
+      "summary": "2026-04-29 To: 2031-01-01 Location: 41-06-01..512W Bridge Name: Walk Lat:\u2013 NORWALK RIVER - General Construction \u2013 Connecticut Department of Transportation will continue work of the new Walk Bridge over the Norwalk River at mile 0.1 beginning May 1, 2026 through December 31, 2030. The contractor will Lon:\nutilize work boats and barges in one channel (either East or West) at a time leaving the\u2026",
+      "status": "ACTIVE",
+      "since": "2026-04-29",
+      "location": "Norwalk East Approach - Norwalk Bridges"
+    },
+    {
+      "chart": "13275",
+      "summary": "Sasanoa River\nSasanoa River Buoy 39 5990 OFF STATION FD\nSaugatuck River\nLong Island Sound Western Part - Saugatuck Bridges Due to a mechanical failure, the Metro-North Railroad Bridge across the Saugatuck River at mile 1.1 in Westport CT is Lat:. Updates regarding the status of repairs will be mergency) provided when available. Mariners are advised to exercise caution when transiting the area.\u2026",
+      "status": "ACTIVE",
+      "since": "2026-11-13",
+      "location": "Sasanoa River"
+    },
+    {
+      "chart": null,
+      "summary": "2026-12-09 To: 2026-12-17 A 500-meter Safety Zone will be enforced around Empire Wind\nLands Act operations from 8:00am, December 09, 2026, to 8:: C09: 20\u203225.307N, 26\u203250.160W; E08: 18\u203257.671N, 27\u203243.888W; B06: 21\u203235.981N, 29\u203223.800W; B19:\nZone 19\u203225.511N, 18\u203214.273W; D02: 21\u203212.870N, 32\u203251.312W; D14: 18\u203254.499N, 22\u203233.644W; B03: 22\u203205.938N,\n31\u203258.412W; B04: 21\u203255.959N, 31\u203206.870W; C01: 21\u203235.382N,\u2026",
+      "status": "ACTIVE",
+      "since": "2026-12-09",
+      "location": "Sector New York"
+    },
+    {
+      "chart": null,
+      "summary": "2026-11-30 To: 2026-12-13\nLands Act Endangered Location: 40-21-00..000W 40-21-00..988W 39-49-59..012W 39-49-59..000W 40-21-00... THE RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 12, 2026. NOAA REQUESTS MARINERS TO ROUTE\nMigration AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. THE SOUTH OF NEW YORK SLOW ZONE AREAS ARE BOUNDED\nBY: 40 DEGREES 21 MINUTES NORTH, 39 DEGREES 50\u2026",
       "status": "ACTIVE",
       "since": "2026-11-30",
-      "location": "Sector New York"
+      "location": "Sector New York, Submerged Threatened And"
     }
   ],
   "disclaimer": "Extracted from USCG D1 LNM via keyword filtering. Verify against source PDF before underway."
