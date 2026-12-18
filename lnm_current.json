@@ -1,12 +1,12 @@
 {
-  "week": 49,
+  "week": 50,
   "year": 2026,
-  "generated_utc": "2026-12-12T08:00:20Z",
-  "pdf_url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm01492026.pdf",
+  "generated_utc": "2026-12-18T20:16:36Z",
+  "pdf_url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm01502026.pdf",
   "model": "text-parser",
   "skipped": [
     {
-      "week": 50,
+      "week": 51,
       "year": 2026,
       "reason": "not_posted"
     }
@@ -14,45 +14,45 @@
   "notices": [
     {
       "chart": null,
-      "summary": "2026-11-27 To: 2026-12-11\nPenobscot Endangered Location: 44-06-59..976W 44-06-59..012W 43-13-59..012W 43-13-59..976W 44-06-59... THE RIGHT WHALE SLOW ZONES ARE IN EFFECT THROUGH DECEMBER 010, 2026. NOAA REQUESTS MARINERS TO ROUTE\nMigration AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. THE SOUTH OF BAR HARBOR SLOW ZONE AREAS ARE\nBOUNDED BY: 44 DEGREES 07 MINUTES NORTH, 43 DEGREES 14\u2026",
+      "summary": "2024-07-01 To: 2027-12-31 Location: Bridge Name: Lat:\u2013Construction at the RFK Bridge across East River at mile 7.8 will commence on July 1, 2024. Hours of operation are during daylight hours. A temporary platform will be installed under the entire length and Lon:\nwidth of suspended span. The platform will reduce the vertical clearance by 4 feet plus 2 feet sag allowance (6 feet total). -. Any\u2026",
       "status": "TEMPORARY",
-      "since": "2026-11-27",
-      "location": "Isle Au Haut Bay - East Threatened And"
+      "since": "2024-07-01",
+      "location": "Main Channel - East River Main Bridges"
     },
     {
       "chart": null,
-      "summary": "2026-11-12 To: 2026-12-31 Location: 40.716511, -73.922681 Bridge Name: Lat:\nGrand St Bridge From November 16, 2026 through December 30, 2026 between 9:00 a.m. and 3:00 p.m. NYSDOT will be utilizing a motorboat with scaffolding to inspect the Grand Street Ave Bridge over Newtown Creek at mile 3.1 for bridge Lon:\ninspectionsRajesh Subedi (929) 471-3140. Mariners are advised to exercise caution and\u2026",
+      "summary": "2026-12-18 To: 2026-12-19 Location: 40-45-24..550W Bridge Name: Lat::00 a.m. and 2:00 p.m., a bridge traveler will be operated under the Queensboro Bridge over East River at mile 5.5 to perform bridge inspection. Mariners requiring full vertical clearance can Lon:\ncontact the contractor via marine radio VHF-FM Ch.. The traveler platform will -be moved out of the navigable channel after work hours\u2026",
       "status": "ACTIVE",
-      "since": "2026-11-12",
-      "location": "East River"
+      "since": "2026-12-18",
+      "location": "Main Channel - East River Main Bridges"
     },
     {
       "chart": null,
-      "summary": "2026-12-08 Lat:: 2026-12-11 Location: 40-44-53..692W Mariners are advised of bridge diving inspection operations at \u00b0Lon:\u00b0. Operations are scheduled from 8:00 a.m. to 4:00 p.m., December 8 through December 10, 2026. A 21-foot -work vessel and dive equipment will be on scene. The navigable waterway is not expected to be impeded; however, mariners are requested to exercise caution when transiting\u2026",
+      "summary": "2027-07-05 Location: Phoenix Marine Co. will be conducting diver\\. 34th St. Heliport, in position 40*44\u201936\u201dN-73*58\u201916\u201d W through\n40*44\u201922\u201dN-73*58\u201920\u201dW. Work will be conducted between 6:00am-2:00pm, from September 15, 2025 to July 5, 2027.\nEquipment on scene will be (1) crane barge, (1) material barge and (1) work platform barge monitoring VHF-CH 9.:::00 a.m. to 5:00 p.m.. In-water work will be\u2026",
       "status": "ACTIVE",
-      "since": "2026-12-08",
+      "since": "2025-09-01",
       "location": "Main Channel - East River"
     },
     {
       "chart": null,
-      "summary": "2026-07-01 To: 2027-12-31 Location: 41-12-19.:\nHousatonic 34.776W Bridge Name: Devon Railroad Bridge CONNECTICUT \u2013 HOUSATONIC RIVER \u2013 Bridge Repairs \u2013 Beginning July 20, 2026, :\nOr Fender Replacement 3.9. Contractor will be utilizing a barge in the navigational channel that will reduce the horizontal clearance to 41\u2019-6\u201d as well as -installing a platform under the bridge outside of the\u2026",
-      "status": "TEMPORARY",
-      "since": "2026-07-01",
-      "location": "Long Island Sound Eastern Part - Bridges"
+      "summary": "Vessel traffic continues to be Lat:\nrestricted to the center span of the bridge due to work trestles placed in both side channels. As part of the demolition of the existing bascule structure, the navigable channel underneath the main span of the new bridge will be shifted to the north of the old bascule Lon:\nstructure\u2019s Pier 1N. This channel will have a 40-foot horizontal clearance and will be\u2026",
+      "status": "ACTIVE",
+      "since": "2025-07-08",
+      "location": "Hampton Harbor"
     },
     {
       "chart": "12354",
       "summary": "2026-06-26 To: 2026-07-04 Location: LARCHMONT, NY \u2013 LARCHMONT HARBOR \u2013 LONG\nLarchmont Harbor East ISLAND SOUND - FIREWORKS SAFETY ZONE Details::00 p.m. until 10:30 p.m. The fireworks barge\nwill be in approximate position 55\u201944\u2019(WGS84) and the Safety Zone encompasses all waters within a 400-\nfoot radius from the barge. Vessels may not enter, remain in, or transit through the Safety Zone during the\u2026",
       "status": "ACTIVE",
       "since": "2026-06-26",
-      "location": "Larchmont Harbor East Entrance"
+      "location": "Long Island Sound Western Part"
     },
     {
       "chart": null,
-      "summary": "2024-08-30 To: 2039-12-31\nMain Channel\nNobska Point Lighted Bell Buoy 26 15555 MISSING FD\nNobska Point Light 15560 LT EXT FD\nWatch Hill Lighted Bell Buoy 2 20025 LT EXT FD\nNapatree Point Ledge Lighted Bell Buoy 6 20045 LT EXT FD\nNapatree Point Ledge Lighted Bell Buoy 6 20045 LT EXT FD\nSeaflower Reef Light 20155 LT EXT FD\nGowanus Flats Lighted Buoy 32 34990 OFF STATION FD\nPrivate\u2026",
+      "summary": "2026-12-09 To: 2027-02-06 Location: 42-20-28..780W Aid Name: Lower Lat:: 11135 Action: RENAME to Lower Middle Channel Lighted Buoy 4 Fl R 2.5s LLNR: 11135 Lon:\n-: 2024-08-30 To: 2039-12-31\nMain Channel\nNobska Point Lighted Bell Buoy 26 15555 MISSING FD\nNobska Point Light 15560 LT EXT FD\nWatch Hill Lighted Bell Buoy 2 20025 LT EXT FD\nNapatree Point Ledge Lighted Bell Buoy 6 20045 LT EXT\u2026",
       "status": "ACTIVE",
-      "since": "2024-08-30",
-      "location": "Logan Airport Security Zone"
+      "since": "2026-12-09",
+      "location": "Logan Airport Security Zone Buoy 16 11033 OFF STATION PA"
     },
     {
       "chart": null,
@@ -63,45 +63,52 @@
     },
     {
       "chart": null,
-      "summary": "\u2013 Safety Zone \u2013 Bridge Construction Mariners are advised that a safety zone will be enforced\nMiddle for construction work on the Glen Island Approach Bridge. The safety zone will be enforced from 7 a.m. until 5 p.m.. The safety zone will only be enforced during periods when construction\nRegulated Navigation Zone operations at the Glen Island Bridge rehabilitation project are in progress. The\u2026",
+      "summary": "2027-12-31 Location: 42-46-23..284W 42-46-23..744W 42-46-22....076W 42-46-23..284W MA - HAVERHILL \u2013 MERRIMACK RIVER \u2013..02467W, to replenish the town\u2019s\nreservoir. The water line will extend into the navigable channel approximately 200 feet anchored to the bottom with rip rap\nmats. The intake portion of the line will be elevated approximately four feet off the bottom of the river. On-scene\u2026",
       "status": "ACTIVE",
-      "since": "2024-12-16",
-      "location": "Middle Channel"
+      "since": "2026-12-10",
+      "location": "Plum Island Sound - Merrimack"
     },
     {
       "chart": null,
-      "summary": "New Bedford Harbor Channel\nNew Bedford Channel - New Hazards To An uncharted wreck has been identified during recent survey work with the following details: length: @13m, Width:@10m Height offLat:\nBedford Harbor Navigation seafloor:@4.9m Least Depth:@4.9m in position 41-38-37.41N, 070-55-08.07W :\u00b0 : 2026-10-21 To: 2027-07-09 DW White Construction Inc. will Lat:\nBedford Harbor Construction conduct\u2026",
-      "status": "ACTIVE",
-      "since": "2026-10-21",
-      "location": "New Bedford Harbor Channel"
+      "summary": "2024-09-13 To: 2039-12-22 Location: NY-LONG ISLAND SOUND \u2013MILTON HARBOR Severe Shoaling has been reported in Milton Harbor. Mariners are\nadvised to proceed with caution while transiting the area.: 2024-09-13 To: 2039-12-28 NY-SHINNECOCK BAY TO EAST ROCKAWAY INLET (Chart\nMoriches Navigation 12352)-MORICHES BAY-Update 2/8/.\u2019s risk. The most severe area of shoaling can be found between buoys 26 and\u2026",
+      "status": "TEMPORARY",
+      "since": "2024-09-13",
+      "location": "Long Island Sound Western Part - Milton"
     },
     {
       "chart": null,
-      "summary": "2026-04-29 To: 2031-01-01 Location: 41-06-01..512W Bridge Name: Walk Lat:\u2013 NORWALK RIVER - General Construction \u2013 Connecticut Department of Transportation will continue work of the new Walk Bridge over the Norwalk River at mile 0.1 beginning May 1, 2026 through December 31, 2030. The contractor will Lon:\nutilize work boats and barges in one channel (either East or West) at a time leaving the\u2026",
+      "summary": "2024-09-13 To: 2039-12-21 Location: NJ-NAVESINK RIVER Recent surveys have shown significant shoaling in\nthe Navesink River. Shoaling exists across the entire reach beginning at the entrance to the Navesink River to Navesink River Buoy 24. Least\ndepths of 2.3 feet to 5.8 feet extending into channel and throughout the waterway. Navigation of the area requires extreme caution due to\nthe encroaching\u2026",
       "status": "ACTIVE",
-      "since": "2026-04-29",
-      "location": "Norwalk East Approach - Norwalk Bridges"
-    },
-    {
-      "chart": "13275",
-      "summary": "Sasanoa River\nSasanoa River Buoy 39 5990 OFF STATION FD\nSaugatuck River\nLong Island Sound Western Part - Saugatuck Bridges Due to a mechanical failure, the Metro-North Railroad Bridge across the Saugatuck River at mile 1.1 in Westport CT is Lat:. Updates regarding the status of repairs will be mergency) provided when available. Mariners are advised to exercise caution when transiting the area.\u2026",
-      "status": "ACTIVE",
-      "since": "2026-11-13",
-      "location": "Sasanoa River"
+      "since": "2024-09-13",
+      "location": "Shrewsbury River - Navesink"
     },
     {
       "chart": null,
-      "summary": "2026-12-09 To: 2026-12-17 A 500-meter Safety Zone will be enforced around Empire Wind\nLands Act operations from 8:00am, December 09, 2026, to 8:: C09: 20\u203225.307N, 26\u203250.160W; E08: 18\u203257.671N, 27\u203243.888W; B06: 21\u203235.981N, 29\u203223.800W; B19:\nZone 19\u203225.511N, 18\u203214.273W; D02: 21\u203212.870N, 32\u203251.312W; D14: 18\u203254.499N, 22\u203233.644W; B03: 22\u203205.938N,\n31\u203258.412W; B04: 21\u203255.959N, 31\u203206.870W; C01: 21\u203235.382N,\u2026",
+      "summary": "2026-12-09 To: 2027-02-07 Location: 41-16-20..332W Aid Name: New Haven Harbor Channel Lat:\nPart - New Haven Lighted Buoy 15 LLNR: 24140 Action: RELOCATE TO: 41-16-20.355N, 072-54-46.349W. :\nChanges -: 2026-12-09 To: 2027-02-07 Location: 41-16-20..864W Aid Name: New Haven Harbor Channel Buoy Lat:\nPart - New Haven 16 LLNR: 24145 Action: RELOCATE TO: 41-16-20.695N, 072-54-36.848W. :\nChanges -:\u2026",
       "status": "ACTIVE",
       "since": "2026-12-09",
-      "location": "Sector New York"
+      "location": "Long Island Sound Eastern ATON Changes"
     },
     {
       "chart": null,
-      "summary": "2026-11-30 To: 2026-12-13\nLands Act Endangered Location: 40-21-00..000W 40-21-00..988W 39-49-59..012W 39-49-59..000W 40-21-00... THE RIGHT WHALE SLOW ZONE IS IN EFFECT THROUGH DECEMBER 12, 2026. NOAA REQUESTS MARINERS TO ROUTE\nMigration AROUND THIS ZONE OR TRANSIT THROUGH IT AT TEN KNOTS OR LESS. THE SOUTH OF NEW YORK SLOW ZONE AREAS ARE BOUNDED\nBY: 40 DEGREES 21 MINUTES NORTH, 39 DEGREES 50\u2026",
+      "summary": "2025-02-13 To: 2027-02-28 Claremont Terminal Channel Shoaling \u2013\u2013 Deep Draft Working Group:. Based on the latest available surveys conducted by\nthe Army Corps of Engineers, November 4, 2024, shoaling has occurred in the channel. The shoaling has minimized the available depth of\nwater to 15 feet near the centerline of the channel. Based on this data, vessels will be restricted to a draft of 13\u2026",
       "status": "ACTIVE",
-      "since": "2026-11-30",
-      "location": "Sector New York, Submerged Threatened And"
+      "since": "2025-02-13",
+      "location": "Additional MSI Categories"
+    },
+    {
+      "chart": null,
+      "summary": "2026-10-01 To: 2026-12-31 Location: 41-15-52..276W Lat:\nPart - North Channel SaybrookConstruction Mariners are advised that, in compliance with Department of the Army Permit No. NAE-2021-03025, Tilcon Connecticut, Inc. plans to To New (Excluding conduct maintenance dredging at 1 Forest Road, Branford, Connecticut, within Long Island Sound. The work is expected to commence and Lon:. Operations\u2026",
+      "status": "ACTIVE",
+      "since": "2026-10-01",
+      "location": "North Channel Saybrook To New Haven"
+    },
+    {
+      "chart": null,
+      "summary": "2026-11-19 To: 2027-03-31 Location: 40-32-15.:.720W Mariners are advised that the Wildlife Conservation Society will deploy three fully submerged acoustic recording moorings nearConstruction (Excluding (Excluding the northern end of Hudson Canyon, in proximity to the Seasonal Management Area for North Atlantic Right Whales, beginning Lon:. Planned retrieval and redeployment is scheduled for March\u2026",
+      "status": "ACTIVE",
+      "since": "2026-11-19",
+      "location": "Sector New York"
     }
   ],
   "disclaimer": "Extracted from USCG D1 LNM via keyword filtering. Verify against source PDF before underway."
