@@ -1,12 +1,12 @@
 {
-  "week": 51,
+  "week": 52,
   "year": 2026,
-  "generated_utc": "2026-12-25T21:04:16Z",
-  "pdf_url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm01512026.pdf",
+  "generated_utc": "2027-01-01T21:56:58Z",
+  "pdf_url": "https://www.navcen.uscg.gov/sites/default/files/pdf/lnms/lnm01522026.pdf",
   "model": "text-parser",
   "skipped": [
     {
-      "week": 52,
+      "week": 53,
       "year": 2026,
       "reason": "not_posted"
     }
@@ -21,31 +21,38 @@
     },
     {
       "chart": null,
-      "summary": "2026-10-23 To: 2027-04-24 Location: 40-45-24..550W Bridge Name: Lat::00 a.m. and 9:00 p.m., a bridge traveler will be operated under the Queensboro Bridge over East River at mile 5.5 to perform bridge inspection. Mariners requiring full vertical clearance can Lon:\ncontact the contractor via marine radio VHF-FM Ch.. The traveler platform will -be moved out of the navigable channel after work hours\u2026",
+      "summary": "2026-11-09 To: 2027-07-17 Location: 40.799311, -73.793589 Bridge Lat:\nName: Throgs Neck Bridge Beginning November 20, 2026 through July 16, 2027, contractor Navillus, will be performing pier rehabilitation at the Throgs Neck Bridge across East River at mile point 15.8. To perform this work contractors will be Lon:\nutilizing a barge, HUGHES 115 (114 ft x 35 ft x 8 ft, light draft 2 ft 6 in).\u2026",
       "status": "ACTIVE",
-      "since": "2026-10-23",
-      "location": "Main Channel - East River Main Bridges"
+      "since": "2026-11-09",
+      "location": "East River"
     },
     {
       "chart": null,
-      "summary": "2022-01-03 To: 2026-12-30 Location: IPCP will be conducting esplanade, bulkhead, and park reconstruction, on the East River, Montgomery St to East 14th Street,\nfrom January 2022 to December 2026, 5-7 days a week, between 6:00am to 6:00pm. Equipment on scene will be Tugboat\nDEBRA QUINN, Inspection Boat, 290 x 40 Mooring Barges, 250 x 62 Gantry Crane Barge, Crawler Crane Barge, 150 x 60\u2026",
+      "summary": "2027-07-05 Location: Phoenix Marine Co. will be conducting diver\\. 34th St. Heliport, in position 40*44\u201936\u201dN-73*58\u201916\u201d\nW through 40*44\u201922\u201dN-73*58\u201920\u201dW. Work will be conducted between 6:00am-2:00pm, from September 15, 2025 to July\n5, 2027. Equipment on scene will be (1) crane barge, (1) material barge and (1) work platform barge monitoring VHF-CH\n9.:::00 a.m.:00 p.m. The work includes installation\u2026",
       "status": "ACTIVE",
-      "since": "2022-01-03",
+      "since": "2024-09-12",
       "location": "Main Channel - East River"
     },
     {
       "chart": null,
-      "summary": "2026-07-01 To: 2027-12-31 Location: 41-12-19.:\nHousatonic 34.776W Bridge Name: Devon Railroad Bridge CONNECTICUT \u2013 HOUSATONIC RIVER \u2013 Bridge Repairs \u2013 Beginning July 20, 2026, :\nOr Fender Replacement 3.9. Contractor will be utilizing a barge in the navigational channel that will reduce the horizontal clearance to 41\u2019-6\u201d as well as -installing a platform under the bridge outside of the\u2026",
-      "status": "TEMPORARY",
-      "since": "2026-07-01",
-      "location": "Long Island Sound Eastern Part - Bridges"
+      "summary": "Vessel traffic continues to be Lat:\nrestricted to the center span of the bridge due to work trestles placed in both side channels. As part of the demolition of the existing bascule structure, the navigable channel underneath the main span of the new bridge will be shifted to the north of the old bascule Lon:\nstructure\u2019s Pier 1N. This channel will have a 40-foot horizontal clearance and will be\u2026",
+      "status": "ACTIVE",
+      "since": "2025-07-08",
+      "location": "Hampton"
+    },
+    {
+      "chart": "12354",
+      "summary": "2026-04-09 To: 2027-04-09 Location: 41-37..#6 buoy near the Hyannis Channel has been identified in position .. Buoy is not marked.\nMariners urged to use caution and maintain sharp lookout in area.\nLittle Bay\nPiscataqua River - Little Bridges Demolition activities have commenced to the General Sullivan Bridge across Little Bay, mile 0.1, between Newington and Dover NH and willLat:. Work trestles\u2026",
+      "status": "ACTIVE",
+      "since": "2026-04-09",
+      "location": "Larchmont Harbor South Entrance"
     },
     {
       "chart": null,
       "summary": "2024-08-30 To: 2039-12-31\nMain Channel\nNobska Point Lighted Bell Buoy 26 15555 MISSING FD\nNobska Point Light 15560 LT EXT FD\nWatch Hill Lighted Bell Buoy 2 20025 LT EXT FD\nNapatree Point Ledge Lighted Bell Buoy 6 20045 LT EXT FD\nNapatree Point Ledge Lighted Bell Buoy 6 20045 LT EXT FD\nSeaflower Reef Light 20155 LT EXT FD\nPrivate Discrepancies\nEllis Island Security Zone Buoy ELSZ1 35006 MISSING\u2026",
       "status": "ACTIVE",
       "since": "2024-08-30",
-      "location": "Little River Ledge Buoy 2 1085 HAZ"
+      "location": "Long Island Sound Eastern Part"
     },
     {
       "chart": null,
@@ -56,24 +63,24 @@
     },
     {
       "chart": null,
-      "summary": "2026-11-01To:#2 and Graving Dock #3... Mariners are advised to transit the area at the slowest safe speed, minimize wake, and proceed\nwith caution. Project vessels will monitor VHF-FM Channels 16 and 13, with a designated working channel to be established. Passing\narrangements should be coordinated via VHF radio, or in advance by telephone when necessary, and approximately 30 minutes may\u2026",
+      "summary": "2025-02-13 To: 2027-02-28 Claremont Terminal Channel Shoaling \u2013\u2013 Deep Draft Working Group:. Based on the latest available surveys conducted by\nthe Army Corps of Engineers, November 4, 2024, shoaling has occurred in the channel. The shoaling has minimized the available depth of\nwater to 15 feet near the centerline of the channel. Based on this data, vessels will be restricted to a draft of 13\u2026",
       "status": "ACTIVE",
-      "since": "2026-11-01",
-      "location": "New London Harbor"
+      "since": "2025-02-13",
+      "location": "Main Channel - New Jersey"
     },
     {
       "chart": null,
-      "summary": "2026-10-01 To: 2026-12-31 Location: 41-15-52..276W Lat:\nPart - North Channel SaybrookConstruction Mariners are advised that, in compliance with Department of the Army Permit No. NAE-2021-03025, Tilcon Connecticut, Inc. plans to To New (Excluding conduct maintenance dredging at 1 Forest Road, Branford, Connecticut, within Long Island Sound. The work is expected to commence and Lon:. Operations\u2026",
+      "summary": "2026-10-13 To: 2026-12-31 Location: 40.638569, -73.878558 Bridge Name: Belt Pkwy Bridge Lat:\nFrom October 19, 2026 through December 30, 2026, between 9:00 a.m. and 3:00 p.m., contractors will be utilizing a barge with a 60\u2019 manlift under the Belt Parkway Bridge over Fresh Creek at mile 0.4 to perform bridge inspection. The barge will be moved out of the Lon:\nnavigable channel after work hours or\u2026",
       "status": "ACTIVE",
-      "since": "2026-10-01",
-      "location": "Long Island Sound Eastern"
+      "since": "2026-10-13",
+      "location": "North"
     },
     {
       "chart": null,
-      "summary": "2026-12-16 To::00am, December 23, 2026, to 8:00am, December 30, 2026, Mariners are to avoid transiting within 500 meters of the\nZone following positions: C09: 20\u203225.307N, 26\u203250.160W; E08: 18\u203257.671N, 27\u203243.888W; B06: 21\u203235.981N, 29\u203223.800W; B19:\n19\u203225.511N, 18\u203214.273W; F09: 18\u203235.116N, 26\u203252.685W; E11: 18\u203243.946N, 25\u203209.048W; D10: 19\u203234.629N,\n25\u203259.594W; D11: 19\u203224.606N, 25\u203208.100W; C12:\u2026",
+      "summary": "2026-12-17 To:.. NOAA REQUESTS MARINERS TO ROUTE AROUND THIS ZONE OR TRANSIT\nTHROUGH IT AT TEN KNOTS OR LESS. THE SOUTH OF NEW YORK SLOW ZONE AREA IS BOUNDED BY: 40 DEGREES 21 MINUTES\nNORTH, 39 DEGREES 50 MINUTES NORTH, 073 DEGREES 17 MINUTES WEST, 073 DEGREES 57 MINUTES WEST. INFORMATION\nABOUT VOLUNTARY VESSEL SPEED RESTRICTIONS CAN ALSO BE FOUND AT:\nHTTPS://WWW.FISHERIES.NOAA... THE RIGHT WHALE\u2026",
       "status": "ACTIVE",
-      "since": "2026-12-16",
-      "location": "Sector New York"
+      "since": "2026-12-17",
+      "location": "Sector New York, Submerged Lands Threatened And"
     }
   ],
   "disclaimer": "Extracted from USCG D1 LNM via keyword filtering. Verify against source PDF before underway."
